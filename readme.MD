@@ -1,4 +1,4 @@
-# Hey, I'm Ranveer Gade 👋
+# Hey, I'm Ranveer Gade 
 
 **CSE Student | Backend Developer | AI/ML Enthusiast**
 
@@ -13,8 +13,8 @@ Passionate about building real-world applications, exploring AI/ML, and solving 
 - Data Structures & Algorithms
 
 ### Connect With Me
-- 💼 [LinkedIn](https://linkedin.com/in/ranveer-g-71924a312)
-- 💻 [GitHub](https://github.com/Ranveergade)
+- [LinkedIn](https://linkedin.com/in/ranveer-g-71924a312)
+- [GitHub](https://github.com/Ranveergade)
 
 ---
 
